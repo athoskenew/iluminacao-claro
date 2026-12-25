@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Iluminação: Lúmens, Lâmpadas LED e Economia | Iluminação Clara</title>
-  <meta name="description" content="Calcule quantos lúmens e quantas lâmpadas LED usar por metro quadrado em cada ambiente (quarto, sala, cozinha, escritório) e simule a economia na conta de luz.">
+  <title>Lúmens e Lâmpadas LED | Iluminação Clara</title>
+  <meta name="description" content="Estime lúmens e lâmpadas por área e simule consumo e custo com potência, horas e tarifa informadas. Valores orientativos, não projeto luminotécnico.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Calculadora de Iluminação e Lâmpadas LED | Iluminação Clara">
-  <meta property="og:description" content="Calcule lúmens ideais por ambiente, quantidade de lâmpadas LED e economia mensal na conta de luz. Grátis e sem cadastro.">
+  <meta property="og:title" content="Lúmens e Lâmpadas LED | Iluminação Clara">
+  <meta property="og:description" content="Estime lúmens e lâmpadas por área e simule consumo e custo com potência, horas e tarifa informadas. Valores orientativos, não projeto luminotécnico.">
   <meta property="og:url" content="https://ferramentasonline.site/iluminacao/">
   <link rel="canonical" href="https://ferramentasonline.site/iluminacao/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/iluminacao/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/iluminacao/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/iluminacao/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Calculadora de Iluminação — ferramenta online gratuita em ferramentasonline.site/iluminacao/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/iluminacao/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como estimar os lúmens e a quantidade de lâmpadas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiplique a área do ambiente pela iluminância em lux selecionada para obter o fluxo luminoso estimado em lúmens. Depois, divida pelo fluxo nominal da lâmpada ou painel escolhido e arredonde a quantidade para cima. É uma aproximação; distribuição, altura, luminária, acabamento e tarefa visual influenciam o projeto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O resultado comprova que a iluminação está conforme a ABNT NBR ISO/CIE 8995-1?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O app aplica presets de lux à área e não avalia todas as condições de um projeto luminotécnico nem certifica conformidade. A referência normativa citada na página precisa ser validada para cada ambiente e condição antes de ser apresentada como base comprovada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como a calculadora estima a economia com LED?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compara potência antiga e potência LED informadas, multiplicadas pela quantidade e pelas horas de uso diário, para um mês de 30 dias; calcula custo com a tarifa digitada e projeta 12 meses. Não consulta sua conta nem considera variações de tarifa, bandeira ou uso ao longo do ano."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -147,6 +179,14 @@
       </a>
     </div>
   </section>
+<section class="sec kc-faq no-print" id="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t">Perguntas frequentes sobre lúmens e iluminação LED</h2>
+  <div class="kc-faq-list">
+    <details><summary>Como estimar os lúmens e a quantidade de lâmpadas?</summary><p>Multiplique a área do ambiente pela iluminância em lux selecionada para obter o fluxo luminoso estimado em lúmens. Depois, divida pelo fluxo nominal da lâmpada ou painel escolhido e arredonde a quantidade para cima. É uma aproximação; distribuição, altura, luminária, acabamento e tarefa visual influenciam o projeto.</p></details>
+    <details><summary>O resultado comprova que a iluminação está conforme a ABNT NBR ISO/CIE 8995-1?</summary><p>Não. O app aplica presets de lux à área e não avalia todas as condições de um projeto luminotécnico nem certifica conformidade. A referência normativa citada na página precisa ser validada para cada ambiente e condição antes de ser apresentada como base comprovada.</p></details>
+    <details><summary>Como a calculadora estima a economia com LED?</summary><p>Compara potência antiga e potência LED informadas, multiplicadas pela quantidade e pelas horas de uso diário, para um mês de 30 dias; calcula custo com a tarifa digitada e projeta 12 meses. Não consulta sua conta nem considera variações de tarifa, bandeira ou uso ao longo do ano.</p></details>
+  </div>
+</section>
 </main>
 
 <footer class="bottom no-print"><div class="wrap">
